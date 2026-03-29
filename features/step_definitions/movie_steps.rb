@@ -19,7 +19,11 @@ end
 Then(/^I should see "(.*)" before "(.*)" in the movie list$/) do |e1, e2|
   #  ensure that that e1 occurs before e2.
   #  page.body is the entire content of the page as a string.
-  pending "Fill in this step in movie_steps.rb"
+  a = page.body.index(e1)
+  b = page.body.index(e2)
+  expect(a < b == true)
+
+  # pending "Fill in this step in movie_steps.rb"
 end
 
 
